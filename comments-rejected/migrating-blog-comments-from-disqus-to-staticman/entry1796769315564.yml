@@ -1,0 +1,12 @@
+_id: 1796769315564
+_parent: "https://chester.me/archives/2024/02/migrating-blog-comments-from-disqus-to-staticman/"
+slug: "migrating-blog-comments-from-disqus-to-staticman"
+replying_to_uid: ""
+message: "Thanks for breaking this down, makes a lot of sense now.\r\nIf you ever need clean product pictures from Shopee, try this <a href=\"https://shopedown.com/shopee-image-downloader\" rel=\"nofollow\">Shopee Image Downloader</a> extension on desktop Chrome. It pulls full-size gallery shots, long description images, and all the variant photos for free without daily limits. A nice perk is that it automatically labels the variant files by their option names. You can preview everything first and pick what you need or just grab the whole batch at once. It works on all ten regional domains, including Brazil and Mexico."
+name: "Shopee Image Downloader"
+email: "4dbf9380b9071af0ad974d0208aaad987c15f7a35fe182400dc83c9ae33ab2b6"
+date: 1796769315
+akismet: spam
+akismet_discard: true
+claude_verdict: "spam"
+claude_reason: "Commercial promotion disguised as a helpful comment. The author name is a product name, and the comment starts with a generic compliment before pivoting to promote a third-party tool with a direct download link. This is classic SEO link-dropping and product advertising, not a genuine engagement with"
